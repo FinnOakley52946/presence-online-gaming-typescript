@@ -1,0 +1,17 @@
+{
+  "name": "presence-online-gaming-typescript",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example": "node --experimental-strip-types src/presence_online.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test src/presence_decision.test.ts"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
